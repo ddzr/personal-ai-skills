@@ -12,6 +12,19 @@ This is a reference collection, not a new set of mandatory skill instructions. S
 - **William Zinsser, [On Writing Well](https://books.google.com/books?id=z-INANBuMBQC).** A prior influence on our discussion of paragraph progression, structure, endings, and reading prose aloud. The precise passage originally discussed has not been recovered.
 - **Paul Graham, [Putting Ideas into Words](https://paulgraham.com/words.html) (2022).** A related reading: articulating a thought can reveal gaps that were invisible before expression. Recommended for thinking and discovery; not independently confirmed as an original influence.
 
+- **Addy Osmani, [Good writing, with or without an agent](https://x.com/addyosmani/status/2130198795678015606) (2026).** Confirmed by the skill's author as a foundational influence on the original writing skill. See the detailed entry immediately below.
+
+### Addy Osmani — Good writing, with or without an agent
+
+- [Original X article](https://x.com/addyosmani/status/2130198795678015606)
+- [Verified readable full-text mirror](https://xtracticle.com/addyosmani/status/2130198795678015606)
+- [Alternative mirror](https://yurkingw.github.io/x-good-reads/x/2130198795678015606/) (not accessible during this review)
+- **Status:** Full article reviewed through the verified mirror matching the original post ID. Confirmed historical influence. **Priority:** Foundational/core reference alongside Graham and Zinsser.
+- **Takeaway:** Good writing must serve a particular reader, communicate a defensible claim clearly, and preserve the writer's contribution. Agents help with research, ideation, outlining, technical review, and adversarial editing; they cannot supply the author's actual experience or judgment.
+- **Direct connections to our existing skills:** Reader-context gap and claim-first framing; paragraph specificity; the connective test for real logical relationships; retention of genuine uncertainty; paragraph-by-paragraph progression; structural revision before sentence polishing; natural spoken voice.
+- **Application to analytical writing:** Preserve measured evidence, original distinctions, material assumptions, and decision implications. The author can speak or write a rough argument before asking an agent to organize it. Use the agent to challenge unsupported inference and flag content that adds no information.
+- **Boundary:** The article discusses AI-detection feedback as an optional editorial aid. We do not optimize detector scores, manufacture personal anecdotes, discard necessary shared context, or equate human-like style with rigorous analysis. For decision memos, retain technical terms and clear qualifications.
+
 ## Review of ten writing-related posts
 
 ### 1. Michael Hewitt — How to Articulate Your Thoughts Like the Top 0.01%
@@ -95,9 +108,9 @@ This is a reference collection, not a new set of mandatory skill instructions. S
 
 | Stage | Best references |
 | --- | --- |
-| Discover and challenge the idea | Hewitt; Rieseberg; Graham, Putting Ideas into Words; Koe |
-| Structure and express the argument | Graham, Write Simply; Zinsser; Rieseberg; Xiaowan |
-| Review for a first-time reader | Rieseberg; Karpathy and ASD-STE100; optional Lieflat style audit |
+| Discover and challenge the idea | Hewitt; Rieseberg; Osmani; Graham, Putting Ideas into Words; Koe |
+| Structure and express the argument | Graham, Write Simply; Zinsser; Osmani; Rieseberg; Xiaowan |
+| Review for a first-time reader | Rieseberg; Osmani; Karpathy and ASD-STE100; optional Lieflat style audit |
 | Improve the skill over time | Writing Style Skill project (human-reviewed adaptation) |
 
 The objective is to improve the clarity, rigor, and usefulness of human thinking, not merely make AI-generated prose appear human.
