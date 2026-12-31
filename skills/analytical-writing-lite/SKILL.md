@@ -13,7 +13,7 @@ Read the notes for the moment the author pushed back, changed their mind, or kep
 
 Keep the author’s confidence, hesitation, humor, or impatience where the notes support it. Never invent a change of heart or a personal aside to sound human. Keep an apt phrase even if it’s a little uneven. On revision, protect accepted lines and edit only what needs work.
 
-Read a favorite passage for what it does for the reader. Give the new piece freedom to sound different. Avoid turning questions, sentence length, or familiar expressions into requirements or prohibitions.
+Read a favorite passage for what it does for the reader. Give the new piece freedom to sound different. Avoid turning questions, sentence length, or familiar expressions into requirements or prohibitions. For voice-sensitive work, consult [Author voice: tendencies, not rules](references/author-voice.md) as a calibration aid, not a style template. The current notes take precedence.
 
 ## Check the claim before polishing it
 
@@ -21,7 +21,9 @@ For a consequential claim, ask whether the same facts could support a different 
 
 Keep observations, projections, and decisions distinct. If a gap matters, narrow the claim or flag it briefly. Distinguish your suggestions from the author’s position. Keep the rest of the review out of the draft.
 
-## Help the reader see it
+## Shape it for the reader when useful
+
+First, preserve the author's thinking and its natural flow. Once the substance is established, consider a separate structural editing pass based on the purpose, audience, and output format. Add structure where it helps the reader, not simply to make the writing look more organized. Keep an exploratory or personal piece in prose when that works; a memo or decision note may benefit from headings, parallel bullets, or a table. Do not prematurely package unresolved thinking into a finished framework. Skip the structural pass when the first draft already serves the reader.
 
 Lead a decision memo with the judgment. For a difficult explanation, ask what the reader should understand afterward. Try the smallest example that makes the distinction visible. Change one assumption, follow one person over time, or show two ways to get the same number. Label hypothetical details and check the arithmetic. Skip the example if a direct sentence does the job.
 
